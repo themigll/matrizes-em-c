@@ -1,2 +1,2 @@
-# Atividade-Extra-Matrizes
-Atividade ponto extra
+# matrizes-em-c
+Exercícios e manipulação de matrizes em linguagem C
